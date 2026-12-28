@@ -847,7 +847,7 @@ bookingForm.addEventListener("submit", async function (e) {
     try {
 
         const response = await fetch(
-            "https://preeti-studio-backend.onrender.com/api/bookings",
+    `${OTP_API_URL}/api/bookings`,
             {
                 method: "POST",
                 headers: {
