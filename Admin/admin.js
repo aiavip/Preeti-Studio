@@ -1820,4 +1820,3 @@ addBookingForm.addEventListener("submit", async (event) => {
 
 
 
-
